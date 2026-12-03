@@ -1,0 +1,47 @@
+[System]
+Name='INCUBADORA'
+Type='mamdani'
+Version=2.0
+NumInputs=1
+NumOutputs=2
+NumRules=5
+AndMethod='min'
+OrMethod='max'
+ImpMethod='min'
+AggMethod='max'
+DefuzzMethod='centroid'
+
+[Input1]
+Name='TEMPERATURA'
+Range=[30 40]
+NumMFs=5
+MF1='MUY_FRIO':'trapmf',[30 30 33 34]
+MF2='FRIO':'trimf',[33 34 35]
+MF3='MUY_CALIENTE':'trapmf',[36 37 40 40]
+MF4='IDEAL':'trimf',[34 35 36]
+MF5='CALIENTE':'trimf',[35 36 37]
+
+[Output1]
+Name='VENTILADOR'
+Range=[0 255]
+NumMFs=4
+MF1='MEDIO':'trimf',[90 165 240]
+MF2='ALTO':'trapmf',[165 240 255 255]
+MF3='APAGADO':'trapmf',[0 0 15 90]
+MF4='BAJO':'trimf',[15 90 165]
+
+[Output2]
+Name='CALENTADOR'
+Range=[0 255]
+NumMFs=4
+MF1='APAGADO':'trapmf',[0 0 15 90]
+MF2='MEDIO':'trimf',[90 165 240]
+MF3='ALTO':'trapmf',[165 240 255 255]
+MF4='BAJO':'trimf',[15 90 165]
+
+[Rules]
+1, 2 3 (1) : 1
+2, 1 2 (1) : 1
+4, 4 4 (1) : 1
+5, 1 1 (1) : 1
+3, 2 1 (1) : 1

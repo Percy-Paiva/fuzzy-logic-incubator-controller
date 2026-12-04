@@ -23,6 +23,6 @@ El controlador estabilizó la planta térmica con un error mínimo en estado est
 
 ## Prototipo y Circuito
 
-![Planta térmica de la incubadora](imagenes/Diagrama%20del%20Controlador.png)
+![Planta térmica de la incubadora](imagenes/Diagrama%20del%20controlador.png)
 
 ![Diagrama del circuito](imagenes/Diagrama%20del%20circuito.png)

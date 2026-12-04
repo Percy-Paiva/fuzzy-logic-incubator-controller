@@ -20,3 +20,9 @@ Sistema de control de lazo cerrado basado en **Lógica Difusa (Inferencia Mamdan
 
 ## 📊 Resultados
 El controlador estabilizó la planta térmica con un error mínimo en estado estacionario y una curva de calentamiento suave sin oscilaciones bruscas, superando el comportamiento tradicional On/Off.
+
+## Prototipo y Circuito
+
+![Planta térmica de la incubadora](imagenes/planta.png)
+
+![Diagrama del circuito](imagenes/Diagrama%20del%20circuito.png)
